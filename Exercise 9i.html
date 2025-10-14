@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> 
+      09-Cart Quantity
+    </title>
+  </head>
+  
+  <body>
+    <button onclick="
+    updateCartQuantity(0);
+       ">
+        Show Quantity
+    </button>
+
+    <button onclick="
+     updateCartQuantity(1);">
+       Add to Cart 
+    </button>
+
+    <button onclick="
+    updateCartQuantity(2)">
+       +2
+    </button>
+
+    <button onclick="
+    updateCartQuantity(3)">
+       +3
+    </button>
+
+    <button onclick="
+    updateCartQuantity(4)">
+         +4
+    </button>
+
+    <button onclick="
+        updateCartQuantity(5)">
+         +5
+    </button>
+    
+    <button onclick="
+      cartItem = 0;
+      console.log('Cart was reset');
+      console.log (`Cart Quantity: ${cartItem}`)">
+         Reset Cart
+    </button>
+
+     <button onclick=" 
+      updateCartQuantity(-2);">
+     -2
+    </button>
+     
+     <button onclick="
+     updateCartQuantity(-3);
+     ">
+     -3
+     </button>
+
+     <p class="display"></p>
+  </body>
+  <script>
+
+    document
+      .querySelector('.display').innerHTML = `Cart Quantity: ${0}`;
+
+        //function getCartQuantity(){}
+
+     let cartItem = 0;
+     
+    function updateCartQuantity(number){
+
+        const cartQuantity = document
+        .querySelector('.display').innerHTML = `Cart Quantity: ${cartItem += number}`;
+
+    if(cartItem + number >= 10){
+       document
+      .querySelector('.display').innerHTML = 'The cart is full';
+
+    }else if(cartItem - number < 0){
+       document
+      .querySelector('.display').innerHTML = 'Not enough items in the cart';
+    }
+   console.log(cartQuantity);
+    }
+  </script>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Exercise 9g</title>
+  </head>
+  <body>
+    <input class="to-display" onkeyup="keyUp()">
+
+    <p class="input-display"></p>
+    <script>
+
+      function keyUp(){
+        document.querySelector('.input-display').innerHTML = document.querySelector('.to-display').value;
+      }
+      </script>
+    </body>
+</html>

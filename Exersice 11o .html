@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Exercise-11o</title>
+  </head>
+  <body>
+    <script>
+      //11o
+      /*
+      let words = ['hello','world','good'];
+
+      let word = -1;
+      for(let i = 0; i <= words.length-1; i++){
+        const Word = words[i];
+      if(Word === 'search'){
+        console.log(i);
+        word = i;
+      }
+      }
+      if(word === -1){
+        console.log(word);
+      }
+
+       //11p
+      const fruits = ['Banana', 'Water_melon', 'Banana', 'Water_melon', 'Paw_paw','Mango','Paw_paw','Mango'];
+
+      let num = -1;
+      for(let i = 0; i <= fruits.length-1; i++){
+        const fruit = fruits[i];
+      if(fruit === 'Water_melon'){
+        console.log(i);
+        num = i;
+        break;
+      }
+      }
+      if(num === -1){
+        console.log(num);
+      }
+      
+    //11q
+    function findIndex(array, word){
+      for(let i = 0; i < array.length; i++){
+        const foundWord = array[i]
+        if(foundWord === word){
+          return i;
+        }
+      }
+      return -1
+    }
+  
+
+   console.log(findIndex(['green','red','blue','red'],'red'));
+   console.log(findIndex(['green','red','blue','red'],'yellow'));
+  
+    //11r
+    function removeEgg(foods){
+      const foundFoods = [];
+    for(let i = 0; i < foods.length; i++){
+      const foundFood = foods[i]
+
+      if(foundFood === 'egg'){
+        continue;
+      } 
+      foundFoods.push(foundFood)
+    }
+    return foundFoods;
+    }
+    console.log(removeEgg(['egg','apple','egg','egg','ham']));
+
+    //11s
+    function removeEgg(foods){
+      const foundFoods = [];
+      let eggRemoved = 0;
+
+    for(let i = 0; i < foods.length; i++){
+      const foundFood = foods[i]
+
+      if(foundFood === 'egg' && eggRemoved < 2){
+        eggRemoved++
+        continue;
+      } 
+      foundFoods.push(foundFood)
+    }
+    return foundFoods;
+    }
+    console.log(removeEgg(['egg','apple','egg','egg','ham']));
+
+    //11t
+    function removeEgg(foods){
+      const foundFoods = [];
+      const reversedFoods = foods.reverse();
+
+      let eggRemoved = 0;
+
+    for(let i = 0; i < reversedFoods.length; i++){
+      const foundFood = reversedFoods[i];
+
+      if(foundFood === 'egg' && eggRemoved < 2){
+        eggRemoved++;
+        continue;
+      } 
+      foundFoods.push(foundFood)
+    }
+    return foundFoods.reverse();
+    }
+    console.log(removeEgg(['egg','apple','egg','egg','ham']));
+    
+    //11u
+    function removeEgg(foods){
+      const foundFoods = [];
+      const newFoods = foods.slice(0);
+      const reversedFoods = newFoods.reverse();
+
+      let eggRemoved = 0;
+
+    for(let i = 0; i < reversedFoods.length; i++){
+      const foundFood = reversedFoods[i];
+
+      if(foundFood === 'egg' && eggRemoved < 2){
+        eggRemoved++;
+        continue;
+      } 
+      foundFoods.push(foundFood)
+    }
+    console.log(foods);
+    return foundFoods.reverse();
+    }
+    console.log(removeEgg(['egg','apple','egg','egg','ham']));
+    
+    //11v
+
+    for(let i = 1; i <= 20; i++){
+      let nums = i;
+
+      if(nums % 3 === 0 && nums % 5 === 0){
+        //nums = 'FizzBuzz'
+        console.log('FizzBuzz');
+      }else if(nums % 3 === 0){
+          //nums = 'Fizz';
+          console.log('Fizz');
+      }else if(nums % 5 === 0){
+          console.log('Buzz');
+      }
+       else{console.log(nums)};
+    }
+      */
+     //11w
+    function findIndex(array, word){
+      for(let i = 0; i < array.length; i++){
+        const foundWord = array[i]
+        if(foundWord === word){
+          return i;
+        }
+      }
+      return -1
+    }
+    let newArray = [];
+    function unique(array){
+        findIndex(array);
+        if(foundWord < 1){
+          foundWord++
+        newArray.push(foundWord)
+        }
+        return newArray;
+      }
+        //console.log(findIndex(['green','red','blue','red'],'red'));
+        //console.log(findIndex(['green','red','blue','red'],'yellow'));
+        console.log(unique(['green','red','blue','red']))
+        
+    </script>       
+  </body>
+</html>     

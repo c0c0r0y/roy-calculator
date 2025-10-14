@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> 10 </title>
+    <style>
+      .cart{
+        background-color: rgb(255,216,20);
+        color: black;
+        border: none;
+        border-radius: 10px;
+        padding: 8px 20px;
+      }
+      .request{
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 3px;
+        padding: 8px 20px;
+      }
+      .later{
+        background-color: rgb(230,230,230);
+        color: black;
+        padding: 8px 20px;
+        border: none;
+        border-radius: 3px;
+
+      }
+    </style>
+  </head>
+  <body>
+    <button class="cart">Add to Cart</button>
+
+    <button class="request">Request now</button>
+
+    <button class="later">Schedule for later</button>
+
+    <button class="js-button" onclick="toCheck()">Test</button>
+
+
+    <script>
+      function toCheck(){
+        const test = document.querySelector('.js-button');
+
+        if(test.classList.contains('js-button')){
+            console.log(true)
+        }else {
+          console.log(false);
+        }
+      }
+    </script>
+  </body>
+</html> 

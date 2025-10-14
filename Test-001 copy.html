@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Test-11</title>
+  </head>
+  <body>
+  <script>
+      /*
+      Given a list of numerous kinds of fruits in an array,
+      * write a function or a program that returns unique fruits from the mixed fruits
+      */
+
+      // 8 unique kinds of fruits
+      const mixedFruits = [
+        "Orange",
+        "PawPaw",
+        "Banana",
+        "Kiwi",
+        "PawPaw",
+        "Mango",
+        "Apple",
+        "pineapple",
+        "Mango",
+        "Water Melon",
+        "Apple",
+        "Water Melon",
+        "Apple",
+        "pineapple",
+        "Banana",
+        "Kiwi",
+        "Mango",
+        "Water Melon",
+        "Apple",
+        "pineapple",
+        "pineapple",
+      ];
+
+      function filterFruit(fruits, mixed){
+        if(fruits === mixed){
+          return true;
+        }else {
+          return false;
+        }
+      }
+
+      const newFruits = [];
+
+      function getUniqueFruits(){
+        
+      for(let i = 0; i < mixedFruits.length; i++){
+        const mixed = mixedFruits[i];
+
+        //I'am confused about the parameter: furit
+
+        //const foundFruits = newFruits.find(){
+       // } 
+      }
+    }
+      /*
+     //const num = [4, 9, 16, 25,29];
+     const newNum = [];
+
+     //const first = num.find(number => number > 18);
+     
+      const getGreaterNum = num => {
+      
+    for(let i = 0; i < num.length; i++){
+
+      if(num[i] > 18){
+         newNum.push(num[i]);
+      }  
+      }
+      return newNum;
+     }
+
+     //function first(number){
+      //return number > 18;
+     //}
+      //console.log(num.find(first));
+      //console.log(first);
+      console.log(getGreaterNum([44, 9, 16, 25,29]));
+      */
+    </script>
+    </body>
+  </html> 

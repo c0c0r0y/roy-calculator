@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> 10h </title>
+    <link>
+    <style>
+      .error{
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="title"> YouTube Subscribe Button</p>
+
+    <button class="js-amazon-button" onclick="updateButton()">Subscribe</button>
+
+    <p>Amazon Shipping Calculator</p>
+    <input class="display">
+
+    <button onclick="toCalculate()" class="caculate-button">Calculate</button>
+
+    <p class ="to-display"></p>
+    <script>
+
+      function toCalculate(){
+        const cost = document.querySelector('.display');
+
+         let display = Number(cost.value);
+
+         const toDisplay = document.querySelector('.to-display');
+
+        if (display < 40 && display >= 0){
+          toDisplay.innerHTML = `$${display += 10}`
+        }
+        
+        else if(display < 0){
+          toDisplay.classList.add('error')
+         toDisplay.innerHTML = `Error: cost cannot be less than $${0}`
+        }
+        
+        else{
+          toDisplay.innerHTML = `$${display}`
+        }
+      }
+
+
+      function updateButton(){
+        const button =document
+          .querySelector('.js-amazon-button');
+
+          if(button.innerHTML === 'Subscribe'){
+            button.innerHTML = 'Subscribed'
+            console.log('Good')
+          }else{
+            button.innerHTML = 'Subscribe'
+          }
+      }
+        
+    </script>
+  </body>
+</html> 

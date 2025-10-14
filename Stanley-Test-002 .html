@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Wobble Project</title>
+    <style>
+      body{
+        background-color: black;
+      }
+      /*.wobble{
+        border: 3px solid red;
+        border-radius: 100%;
+        height: 30px;
+      }
+        */
+    </style>
+  </head>
+  <body><!--
+    <div class="wobble">
+       <option value="0.8"> 0.8</option>
+    </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+    <div class="wobble"> </div>
+  -->
+
+    <script>
+      for (let i = 0; i <= 20; i++){
+        let num = i;
+        if(num % 5 === 0 && num % 3 === 0){
+          num ='FizzBuzz';
+        }else if(num % 5 === 0){
+          num = 'Buzz'
+        }else if(num % 3 === 0){
+          num = 'Fizz'
+        }
+        console.log(num)
+      }
+  </script>
+  </body>
+</html> 

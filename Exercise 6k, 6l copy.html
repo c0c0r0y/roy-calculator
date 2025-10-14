@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> 
+      Cart Quantity
+    </title>
+  </head>
+  
+  <body>
+    <button onclick="
+      console.log (`Cart Quantity: ${cartItem}`)"> Show Quantity
+    </button>
+
+    <button onclick="
+     maxQuantity();
+     cartItem += 1">
+       Add to Cart 
+    </button>
+
+    <button onclick="
+    maxQuantity();
+    cartItem += 2">
+       +2
+      </button>
+
+    <button onclick="
+    maxQuantity();
+    cartItem += 3">
+       +3
+    </button>
+
+
+    <!-- Excrise 5h -->
+    <button onclick="
+    maxQuantity();
+    cartItem += 4;">
+         +4
+    </button>
+
+     <button onclick="
+       maxQuantity();
+       cartItem = +5">
+         +5
+    </button>
+    
+    <!-- Exercise 5i -->
+  <button onclick="
+      cartItem = 0;
+      console.log('Cart was reset');
+      console.log (`Cart Quantity: ${cartItem}`)"
+    > Reset Cart
+  </button>
+
+    <!-- Excrise 5j and 5k-->
+     <button onclick=" 
+     maxQuantity()
+     cartItem -= 2;">
+     -2
+     </button>
+     
+     <button onclick="
+     maxQuantity()
+     cartItem -= 3;">
+     -3
+     </button>
+  </body>
+  <script>
+    function maxQuantity(){
+
+      if (cartItem > 0 && cartItem < 10){
+      console.log (`Cart Quantity: ${cartItem -= cartItem}`)
+
+    }else if(cartItem >= 10){
+      alert('The cart is full');
+      console.log (`Cart Quantity: ${cartItem}`)
+    }
+    else if(cartItem < 0){
+      alert('Not enough items in the cart'); console.log (`Cart Quantity: ${cartItem}`)
+    }
+    }
+    let cartItem = 0;
+
+    
+    
+  </script>
+</html>

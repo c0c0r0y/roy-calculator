@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Remake Todo-List</title>
+  </head>
+  <style>
+    body{
+      background-color: burlywood;
+    }
+    .css-input,
+    .css-date{
+      padding: 10px;
+      font-size: 15px;
+      border: 3px solid black;
+      border-radius: 9px; 
+    }
+    .css-button{
+      background-color: blue;
+      color: white;
+      padding: 10px;
+      font-size: 15px;
+      border: 3px solid black;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .css-button:hover{
+      background-color: green;
+      color: black;
+    }
+    .css-button:active{
+      background-color: rgb(102, 255, 102);
+      color: white;
+    }
+    .css-delete-button{
+      background-color: black;
+      color: red;
+      padding: 10px;
+      font-size: 15px;
+      border: none;
+      border-radius: 9px;
+      cursor: pointer;
+    } 
+    .css-delete-button:hover{
+      background-color: red;
+      color: black;
+    }
+    .css-display{
+      font-size: 30px;
+      display: grid;
+      border: 1px solid black;     
+      grid-template-columns: 50px 350px 200px 120px;
+      column-gap: 10x;
+      margin-top: 10px;
+      row-gap: 10px;
+    }
+    .todo-flex{
+      display: flex;
+      flex-wrap: wrap;
+    }
+  </style>
+  <body>
+    <input type="text" 
+    class="js-input css-input" placeholder="Todo-List">
+
+    <input type="date" class="js-date css-date">
+
+    <button onclick="addTodoList()"  
+      class="js-button css-button">
+          Add To List
+      </button>
+
+    <div class="js-display css-display" ></div>
+    
+  </body>
+  <script>
+     const list = [{name: '', date: ''}
+      
+    ];
+     
+    // renderToDo();
+
+     function renderToDo(){
+     let todoList = '';
+      for(let i = 0; i < list.length; i++){ 
+        const name_object = list[i];
+       
+        const name_date = name_object.date;
+        const name_name = name_object.name;       
+
+        const html = `
+        <div>
+          <input class type="checkbox">
+        </div>
+
+        <div class="todo-flex">
+          ${name_name}
+        </div> 
+
+        <div>
+          ${name_date}
+        </div>
+       
+
+        <button onclick="list.
+          splice(${i},1) 
+          renderToDo()
+          "class= "js-delete-button css-delete-button">
+            Delete
+        </button>
+        </div>
+            `;
+         todoList += html;
+      }
+    
+       document.querySelector('.js-display')
+        .innerHTML = todoList;
+       console.log(todoList);
+    }
+
+    function addTodoList(){
+        const listValue = document.querySelector('.js-input');
+        const listName  = listValue.value;
+
+        const dueDate = document.querySelector('.js-date');
+        const dateValue = dueDate.value;
+
+
+        list.push({name: listName, date: dateValue});
+      // console.log(list);
+       listValue.value = '';
+       
+       //Question: the variable (listName) does not clear the input. Has to be (listValue.value). Why?
+       //listName = '';
+
+       //Question 2: the delet button should not be parralell. How do I acheive this?
+       renderToDo();
+    }
+  </script>
+</html> 

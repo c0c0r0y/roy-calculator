@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Test-11</title>
+  </head>
+  <body>
+    <p>Todo List</p>
+    <input class = "js-items" placeholder="Todo name">
+
+    <input class="display-date" type='date'>
+
+    <button onclick="
+    toAdd()">Add</button>
+
+    <div class="display"></div>
+  </body>
+  <script>
+ 
+    const list = {
+      todoInput: 'wash',
+      todoDate:'12'
+    };
+
+    function renderTodo(){
+    let todoList = '';
+
+    for(let i = 0; i < list.length; i++){
+      const todoInput = list[i];
+
+      const todoDate = document.querySelector('.display-date');
+        const dDate = todoDate.value;
+    `
+      <div>
+      ${todo}
+      </div>
+      <div>
+        ${dDate}
+      </div>
+    <button onclick="todo
+    .splice(${i}, 1)
+    renderTodo()">
+      Delete
+    </button>
+    `;
+    todoList += html;
+    }
+    console.log(todoList);
+    document.querySelector('.display').innerHTML = todoList;
+  }
+
+    function toAdd(){
+       const add = document.querySelector('.js-items');
+       const items = add.value;
+
+         list.push(items); 
+         add.value = '';
+  
+      console.log(list);
+      renderTodo()
+    }
+
+    /*
+     const list = [
+      'wash',
+      'sleep', 
+      'pray']
+
+      
+     const list = [
+      1,
+       3,
+       4]
+
+      let minerals = 0;
+
+      for(let i = 0; i < list.length; i++){
+        const bottle = list[i];
+       // console.log(bottle);
+        
+        minerals += bottle;
+       // minerals += minerals1;
+       // minerals += bottle;
+       console.log(minerals)
+      }
+      console.log(minerals);
+      */
+  </script>
+</html> 

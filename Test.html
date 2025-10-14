@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> 1st </title>
+  </head>
+  <body>
+    <p class="title"> YouTube Subscribe Button</p>
+
+    <button class="js-amazon-button" onclick="updateButton()">Subscribe</button>
+
+    <p>Amazon Shipping Calculator</p>
+    <input class="display">
+
+    <button onclick="toCalculate()" class="caculate-button">Calculate</button>
+
+    <p class ="to-display"></p>
+    <script>
+
+      function toCalculate(){
+         let display = Number(document.querySelector('.display').value);
+
+        if (display < 40){
+          document.querySelector('.to-display').innerHTML = `$${display += 10}`
+        }else{document.querySelector('.to-display').innerHTML = `$${display}`}
+        
+      }
+      function updateButton(){
+        const button =document
+          .querySelector('.js-amazon-button');
+
+          if(button.innerHTML === 'Subscribe'){
+            button.innerHTML = 'Subscribed'
+            console.log('Good')
+          }else{
+            button.innerHTML = 'Subscribe'
+          }
+      }
+      /*
+      function convertToFahrenheit(celsius){
+         return (celsius * 9 / 5) + 32;
+        }
+
+        //convertToFahrenheit(25);
+
+        function convertToCelsius(fahrenheit){
+          return (fahrenheit - 32) * 5 / 9;
+        }
+
+       // convertToCelsius(86);
+
+        //7f
+        
+        function convertTemperature(degree, unit){
+          return degree + unit;
+
+         if(unit === 'F'){
+          return convertToCelsius(86);
+         }else if (unit === 'C'){
+          return convertToFahrenheit(25)
+         }
+         //return degree
+        } 
+        
+        console.log(convertTemperature(25, 'C')); 
+        
+        console.log(convertTemperature(86, 'F'));*/
+    </script>
+  </body>
+</html> 

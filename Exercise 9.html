@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Exercise 9</title>
+  </head>
+  <body>
+    <!--9a-->
+    <button onclick="
+      console.log(document.querySelector('.button'))" class = "button">
+        9a
+    </button>
+
+    <!--9b-->
+    <button onclick="document
+      .querySelector('.button2').innerHTML = '9b done!' " class = "button2">9b</button>
+
+      <!--9c-->
+      <button onclick="document.querySelector('.heads').innerHTML = 'You chose: heads' ">Heads</button>
+
+      <button onclick="document.querySelector('.tails').innerHTML = 'You chose: tails'">Tails</button>
+
+      <p class = "heads class = tails"></p>
+
+      <!--9d, 9e, 9f-->
+      <input class="text1" onkeydown="
+      displayOnKeydown()
+      ">
+
+      <button onclick = "
+      toDisplayName()">
+          Submit
+      </button>
+      <p class="text2"></p>
+      <script>
+        function displayOnKeydown(){
+           if(event.key === 'Enter'
+      ){
+        toDisplayName()
+      };
+        }
+        function toDisplayName(event){
+          const text = document.querySelector('.text1').value;
+       document.querySelector('.text2').innerHTML = `Your name is: ${text}`
+        }
+      </script>
+    </body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+  <head><title>Exercise 8</title></head>
+  <body>
+    <!--8a-->
+    <script>
+    //8a
+    const basketballProduct = {
+      name: 'basketball', price: 2095, 
+    }
+
+    console.log(basketballProduct)
+
+    //8b
+    basketballProduct.price += 500;
+    console.log(basketballProduct);
+
+    //8c
+    basketballProduct['delivery-time'] = '3 days'
+    console.log(basketballProduct)
+
+    //8d
+    function comparePrice(product1, product2){
+      if(product1.price > product2.price){
+        return product2;
+      } else{
+        return product1;
+      }
+    };
+
+      const product1 ={
+        name : 'Mat',
+        price : 400,
+      };
+
+     const product2 ={
+       name : 'Matress',
+        price : 9000,
+    };
+
+    console.log(comparePrice(product1, product2));
+
+    //8e
+    function isSameProduct(product3, product4){
+      if(product3.name === product4.name && product3.price === product4.price ){
+        return true;
+      }else{
+        return false;
+      }
+    };
+
+   const product3 = {
+      name : 'Matress',
+        price : 8999,
+    };
+    
+    const product4 = {
+      name : 'Matress',
+        price : 8999,
+    };
+    
+    const product5 = {
+      name : 'Pillow',
+      price : 599,
+    }
+
+    console.log(isSameProduct(product3, product4));
+
+    console.log(isSameProduct(product3, product5))
+
+    //8f
+
+    let randomWord = 'ALL CASES';
+    let lowerCase = 
+    randomWord.toLowerCase()
+
+    console.log(lowerCase)
+
+    //8g
+
+    const multipleStrings = 'Some text'
+  
+    console.log(multipleStrings.repeat(3))
+
+  </script>
+  </body>
+</html>

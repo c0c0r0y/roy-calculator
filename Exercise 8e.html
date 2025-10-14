@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head><title>Exercise 8e</title></head>
+  <body>
+    
+    <script>
+    //8e
+    function isSameProduct(product1, product2){
+      if(product1.name === product2.name && product1.price === product2.price ){
+        return true;
+      }else{
+        return false;
+      }
+    };
+
+   const product1 = {
+      name : 'Matress',
+        price : 9000,
+    };
+    
+    const product3 = {
+      name : 'Matress',
+        price : 9000,
+    };
+    
+
+    console.log(isSameProduct(product1, product2))
+  </script>
+  </body>
+</html>

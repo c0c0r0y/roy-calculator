@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Game</title>
+  </head>
+  <body>
+    <h1>Rock Paper Sicissors</h1>
+  <button onclick="
+  const randomNumber = Math.random();
+
+  let move ='';
+
+  if (randomNumber >= 0 && randomNumber < 1 / 3){
+    move = 'Rock';
+  } else if(randomNumber >= 1 / 3 && randomNumber < 2 / 3){
+    move = 'Papper';}
+  else if(randomNumber >= 2 / 3 && randomNumber < 1){
+    move = 'Sicissors';}
+
+    console.log(move);
+
+    let result = '';
+    if (move === 'Rock'){
+      result = 'Tie!';
+    } else if(move === 'Papper'){
+       result = 'You lose!';} 
+      else if(move === 'Sicissors' ){
+        result = 'You win!'
+      }
+      alert(`You picked ${'Rock'}. Computer picked ${move}. ${result}`);
+  ">Rock</button>
+
+  <button onclick="
+  let sMove = '';
+
+  const randomNumber2 = Math.random();
+
+  if(randomNumber2 >= 0 && randomNumber2 < 1 / 3){
+    sMove = 'Rock';
+  } else if(randomNumber2 >= 1 /3 && randomNumber2 < 2 / 3){
+    sMove = 'Papper';
+  }else if(randomNumber2 >= 2 / 3 && randomNumber2 < 1){
+    sMove = 'Sicissors';
+  }
+
+  let result2 ='';
+
+  if(sMove === 'Rock'){
+    result2 = 'You win!';
+  }else if(sMove === 'Papper'){
+    result2 = 'Tie!';
+  }else if(sMove === 'Sicissors'){
+    result2 = 'You lose!';
+  }
+
+  alert(`You picked Papper. Computer picked ${sMove}. ${result2}`);
+  ">Papper</button>
+
+  <button onclick="
+    const randomNumber3 = Math.random();
+
+    let pMove ='';
+      if(randomNumber3 >= 0 && randomNumber3 < 1 / 3){
+        pMove = 'Rock';
+      }else if(randomNumber3 >= 1 / 3 && randomNumber3 < 2 / 3){
+        pMove = 'Papper';
+      }else if(randomNumber3 >= 2 / 3 && randomNumber3 < 1){
+        pMove = 'Sicissors'
+      }
+
+      let result3 = '';
+
+      if(pMove === 'Rock'){
+        result3 = 'You lose!';
+      }else if(pMove === 'Papper'){
+        result3 = 'You win!'
+      }else if(pMove === 'Sicissors'){
+        result3 = 'Tie'
+      }
+
+    alert(`You picked Sicissors. Computer picked ${pMove}. ${result3}`)
+    ">Sicissors
+  </button>
+  <script>
+   function function1(){}
+  </script>
+  </body>
+</html>

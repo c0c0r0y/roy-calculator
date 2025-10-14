@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Exercise-11a</title>
+  </head>
+  <body>
+    <script>
+      /*
+      const nums = [
+        10,
+        20,
+        30
+      ];
+
+      nums.slice(2);
+      nums.push(99);
+       console.log(nums);
+      
+       //11b
+       function getLastValue(array){
+        const lastValue = array.length - 1;
+         console.log(array[lastValue]);
+       }
+
+       getLastValue([1,20,22,24,5]);
+       getLastValue(['hi','hello','good']);
+
+       function getLastValue(array) {
+        const lastIndex = array.length - 1;
+        return array[lastIndex];
+      }
+      console.log(getLastValue([1, 20, 22, 24, 5]));
+      console.log(getLastValue(['hi', 'hello', 'hey']));
+      */
+
+
+       //11c
+       function arraySwap(array){
+        const lastIndex = array.length-1;
+        
+        const switched1 = array[lastIndex];
+        
+        let switched2 = array[0];
+
+        array[lastIndex] = switched2;
+        array[0] = switched1;
+
+        return array;
+       }
+
+       console.log(arraySwap([1,20,22,24,53]));
+       console.log(arraySwap(['hi', 'hello', 'good']))
+       
+    </script>
+  </body>
+</html>

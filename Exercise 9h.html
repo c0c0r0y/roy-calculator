@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Exercise 9h</title>
+  </head>
+  <body>
+       <p class="title"> YouTube Subscribe Button</p>
+
+    <button class="js-amazon-button" onclick="updateButton()">Subscribe</button>
+
+    <p>Amazon Shipping Calculator</p>
+    <input class="display">
+
+    <button onclick="toCalculate()" class="caculate-button">Calculate</button>
+
+    <p class ="to-display"></p>
+    <script>
+
+      function toCalculate(){
+         let display = Number(Math.round(document.querySelector('.display').value));
+
+        if (display < 40){
+          document.querySelector('.to-display').innerHTML = `$${display += 10}`
+        }else{document.querySelector('.to-display').innerHTML = `$${display}`}
+        
+      }
+      function updateButton(){
+        const button =document
+          .querySelector('.js-amazon-button');
+
+          if(button.innerHTML === 'Subscribe'){
+            button.innerHTML = 'Subscribed'
+            console.log('Good')
+          }else{
+            button.innerHTML = 'Subscribe'
+          }
+      }
+      </script>
+    </body>
+</html>

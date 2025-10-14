@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Test-11</title>
+  </head>
+  <body>
+    <script>
+    // global scope
+/**
+ *  Given a list of numerous kinds of fruits in an array,
+ * write a function or a program that returns unique fruits from the mixed fruits
+ *
+ */
+
+ // 8 unique kinds of fruits
+const mixedFruits = [
+  "Orange",
+  "PawPaw",
+  "Banana",
+  "Kiwi",
+  "PawPaw",
+  "Mango",
+  "Apple",
+  "pineapple",
+  "Mango",
+  "Water Melon",
+  "Apple",
+  "Water Melon",
+  "Apple",
+  "pineapple",
+  "Banana",
+  "Kiwi",
+  "Mango",
+  "Water Melon",
+  "Apple",
+  "pineapple",
+  "pineapple",
+];
+
+
+function filterFruit(fruit, newFruit) {
+  if (fruit === newFruit){
+    return true;
+  } else {
+    return false;
+  }
+}
+
+// const filterFunc = (fruit) => console.log(fruit);
+
+const uniqueFruits = [];
+
+function removeDuplicate(mixedFruits) {
+
+  for (let i = 0; i < mixedFruits.length; i++) {
+    const newFruit = mixedFruits[i];
+    const foundFruit = uniqueFruits.find((fruit) =>
+      filterFruit(fruit, newFruit)
+    );
+    if (!foundFruit) {
+      uniqueFruits.push(newFruit);
+    }
+  }
+  return uniqueFruits;
+}
+// console.log(removeDuplicate([]));
+
+
+// console.log("TOTAL ITEM: ", mixedFruits.length);
+const result = removeDuplicate(mixedFruits);
+console.log(result.length);
+console.log(result);
+  </script>
+  </body>
+</html> 

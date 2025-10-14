@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <title>Exercise 6j</title>
+  <body>
+    <button onclick="playGame('heads')">
+      Heads
+    </button>
+
+    <button onclick="playGame('tails')">
+      Tails
+    </button>
+    <script>
+      //8j
+      const score = {
+        wins : 0,
+        losses : 0
+      }
+
+      localStorage.getItem('score');
+
+      
+      function playGame(guess){
+      
+      const random1 = Math.random();
+      
+      let computerMove = '';
+
+      //const result = 
+
+     console.log(computerMove = random1 < 0.5 ? 'heads' : 'tails'); 
+
+
+      //console.log(computerMove === guess ? 'You win!' : 'You lose!')
+      
+     // const guess = 'heads';
+      
+      console.log(computerMove === guess ? `You win! Wins: ${score.wins += 1}, Losses: ${score.losses}` : `You lose Wins: ${score.wins}, Losses: ${score.losses +=1}`);
+
+      localStorage.setItem('score', JSON.stringify(score));
+    
+     // console.log(computerMove);
+
+     /*if(computerMove ===guess){
+      console.log(score.wins += 1)
+     }else{console.log(score.losses += 1)}
+     */
+     }
+      </script>
+  </body>
+</html>
